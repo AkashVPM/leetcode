@@ -87,8 +87,6 @@ def shell_sort(nums):
 
 
 
-
-
 # a = [2,0,2,1,1,0]
 # print(intersection_sort(a))
 
