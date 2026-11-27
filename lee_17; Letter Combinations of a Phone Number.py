@@ -22,3 +22,20 @@ class Solution:
                     temp.append(j+k)
             out = temp
         return out
+        
+        # back tracking
+        out =[]
+        path = []
+        def bt_dfs(index): 
+            if index == len(digits): 
+                out.append("".join(path))
+                return
+
+            for i in d[int(digits[index])]:
+                path.append(i)
+                bt_dfs(index+1)
+                path.pop()
+        
+        
+        bt_dfs(0)
+        return out
