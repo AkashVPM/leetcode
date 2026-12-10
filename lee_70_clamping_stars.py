@@ -18,6 +18,24 @@ class Solution:
 
         val =  self.climbStairs(n-1) + self.climbStairs(n-2)
         return val
+    
+    def climbStairs(self, n: int) -> int:
+        stars = {}
+        def dts(i):
+            if i == 1: 
+                return 1 
+            
+            if i == 2: 
+                return 2
+            
+            if i in stars: 
+                return stars[i]
+
+            stars[i] =  dts(i-1) + dts(i-2)
+            return stars[i]
+        
+        
+        return dts(n)
 
 
 a = Solution()
